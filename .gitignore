@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Training artifacts and private experiment runs
+logs/
+run/
+runs/
+checkpoints/
+checkpoint/
+*.pt
+*.pth
+*.ckpt
+
+# Archives and generated packages
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Local scratch and generated noise
+tmp/
+temp/
+*.bak
+*.old
+log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
